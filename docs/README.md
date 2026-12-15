@@ -17,3 +17,4 @@ Additional documentation for the SDK.
   vars; token-helper script for local `livekit-server --dev` runs.
 - [Developer tools](tools.md) — `clang-tidy`, `clang-format`, `valgrind`,
   Doxygen, pre-commit hook, Rust submodule recovery tips.
+- [Publisher startup bandwidth](publisher-bitrate.md) — optional per-connection estimates and constraints, lifecycle behavior and validation limits.
