@@ -416,6 +416,10 @@ When adding new client facing functionality, add benchmarking to understand the 
 expensive stages. Manual `workflow_dispatch` runs intentionally opt back into
 all filtered stages; normal pull requests and pushes use the path filters.
 
+The build, test, and release matrices use standard `macos-26` (ARM64) and
+`macos-26-intel` (x64) runners so fork validation does not require paid larger
+runners. Keep both architecture rows and their existing build/test steps.
+
 
 - `.github/workflows/ci.yml` — Top-level PR/push/manual aggregator and path
   filter owner.
