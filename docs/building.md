@@ -21,6 +21,10 @@ CMake/vcpkg flows.
 | macOS    | Apple Clang from current Xcode Command Line Tools or full Xcode | Apple developer tools |
 | Windows  | Visual Studio 2019+ (MSBuild or Ninja) | vcpkg (see below) |
 
+CI builds, tests, and packages macOS releases on the standard `macos-26` (ARM64) and
+`macos-26-intel` (x64) hosted runners. Both architectures retain their SDK,
+example and test coverage without requiring paid larger runners.
+
 ### Dependencies
 
 These dependencies are linked by the SDK, used directly by its production C++
